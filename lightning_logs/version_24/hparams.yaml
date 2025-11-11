@@ -1,0 +1,6 @@
+emb_dim_feat: 16
+emb_dim_phone: 96
+hidden_dim: 256
+lr: 0.001
+max_word_len_bucket: 20
+vocab_size: 42

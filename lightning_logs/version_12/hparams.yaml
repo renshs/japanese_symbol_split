@@ -1,0 +1,4 @@
+emb_dim: 128
+hidden_dim: 256
+lr: 0.001
+vocab_size: 42
